@@ -1,0 +1,362 @@
+[
+  {
+    "start_id": "mp-390",
+    "end_id": "mp-2657",
+    "category": "exp_exp",
+    "lcm_atoms": 12,
+    "start_atoms": 6,
+    "end_atoms": 12,
+    "start_ehull": 0.0,
+    "end_ehull": 0.043638704166665
+  },
+  {
+    "start_id": "mp-390",
+    "end_id": "mp-1840",
+    "category": "exp_exp",
+    "lcm_atoms": 24,
+    "start_atoms": 6,
+    "end_atoms": 24,
+    "start_ehull": 0.0,
+    "end_ehull": 0.0030413275
+  },
+  {
+    "start_id": "mp-1840",
+    "end_id": "mp-2657",
+    "category": "exp_exp",
+    "lcm_atoms": 24,
+    "start_atoms": 24,
+    "end_atoms": 12,
+    "start_ehull": 0.0030413275,
+    "end_ehull": 0.043638704166665
+  },
+  {
+    "start_id": "mp-390",
+    "end_id": "mp-34688",
+    "category": "exp_theo",
+    "lcm_atoms": 6,
+    "start_atoms": 6,
+    "end_atoms": 6,
+    "start_ehull": 0.0,
+    "end_ehull": 0.014502442499999001
+  },
+  {
+    "start_id": "mp-390",
+    "end_id": "mp-1439",
+    "category": "exp_theo",
+    "lcm_atoms": 12,
+    "start_atoms": 6,
+    "end_atoms": 12,
+    "start_ehull": 0.0,
+    "end_ehull": 0.004523600833332001
+  },
+  {
+    "start_id": "mp-390",
+    "end_id": "mp-554278",
+    "category": "exp_theo",
+    "lcm_atoms": 12,
+    "start_atoms": 6,
+    "end_atoms": 12,
+    "start_ehull": 0.0,
+    "end_ehull": 0.006417397499999001
+  },
+  {
+    "start_id": "mp-390",
+    "end_id": "mp-2420244",
+    "category": "exp_theo",
+    "lcm_atoms": 12,
+    "start_atoms": 6,
+    "end_atoms": 12,
+    "start_ehull": 0.0,
+    "end_ehull": 0.016494126666666
+  },
+  {
+    "start_id": "mp-390",
+    "end_id": "mp-430",
+    "category": "exp_theo",
+    "lcm_atoms": 12,
+    "start_atoms": 6,
+    "end_atoms": 12,
+    "start_ehull": 0.0,
+    "end_ehull": 0.039483500833334004
+  },
+  {
+    "start_id": "mp-2657",
+    "end_id": "mp-1439",
+    "category": "exp_theo",
+    "lcm_atoms": 12,
+    "start_atoms": 12,
+    "end_atoms": 12,
+    "start_ehull": 0.043638704166665,
+    "end_ehull": 0.004523600833332001
+  },
+  {
+    "start_id": "mp-2657",
+    "end_id": "mp-554278",
+    "category": "exp_theo",
+    "lcm_atoms": 12,
+    "start_atoms": 12,
+    "end_atoms": 12,
+    "start_ehull": 0.043638704166665,
+    "end_ehull": 0.006417397499999001
+  },
+  {
+    "start_id": "mp-2657",
+    "end_id": "mp-34688",
+    "category": "exp_theo",
+    "lcm_atoms": 12,
+    "start_atoms": 12,
+    "end_atoms": 6,
+    "start_ehull": 0.043638704166665,
+    "end_ehull": 0.014502442499999001
+  },
+  {
+    "start_id": "mp-2657",
+    "end_id": "mp-2420244",
+    "category": "exp_theo",
+    "lcm_atoms": 12,
+    "start_atoms": 12,
+    "end_atoms": 12,
+    "start_ehull": 0.043638704166665,
+    "end_ehull": 0.016494126666666
+  },
+  {
+    "start_id": "mp-2657",
+    "end_id": "mp-430",
+    "category": "exp_theo",
+    "lcm_atoms": 12,
+    "start_atoms": 12,
+    "end_atoms": 12,
+    "start_ehull": 0.043638704166665,
+    "end_ehull": 0.039483500833334004
+  },
+  {
+    "start_id": "mp-390",
+    "end_id": "mp-754769",
+    "category": "exp_theo",
+    "lcm_atoms": 24,
+    "start_atoms": 6,
+    "end_atoms": 24,
+    "start_ehull": 0.0,
+    "end_ehull": 0.036293397500001004
+  },
+  {
+    "start_id": "mp-1840",
+    "end_id": "mp-1439",
+    "category": "exp_theo",
+    "lcm_atoms": 24,
+    "start_atoms": 24,
+    "end_atoms": 12,
+    "start_ehull": 0.0030413275,
+    "end_ehull": 0.004523600833332001
+  },
+  {
+    "start_id": "mp-1840",
+    "end_id": "mp-554278",
+    "category": "exp_theo",
+    "lcm_atoms": 24,
+    "start_atoms": 24,
+    "end_atoms": 12,
+    "start_ehull": 0.0030413275,
+    "end_ehull": 0.006417397499999001
+  },
+  {
+    "start_id": "mp-1840",
+    "end_id": "mp-34688",
+    "category": "exp_theo",
+    "lcm_atoms": 24,
+    "start_atoms": 24,
+    "end_atoms": 6,
+    "start_ehull": 0.0030413275,
+    "end_ehull": 0.014502442499999001
+  },
+  {
+    "start_id": "mp-1840",
+    "end_id": "mp-2420244",
+    "category": "exp_theo",
+    "lcm_atoms": 24,
+    "start_atoms": 24,
+    "end_atoms": 12,
+    "start_ehull": 0.0030413275,
+    "end_ehull": 0.016494126666666
+  },
+  {
+    "start_id": "mp-1840",
+    "end_id": "mp-754769",
+    "category": "exp_theo",
+    "lcm_atoms": 24,
+    "start_atoms": 24,
+    "end_atoms": 24,
+    "start_ehull": 0.0030413275,
+    "end_ehull": 0.036293397500001004
+  },
+  {
+    "start_id": "mp-1840",
+    "end_id": "mp-430",
+    "category": "exp_theo",
+    "lcm_atoms": 24,
+    "start_atoms": 24,
+    "end_atoms": 12,
+    "start_ehull": 0.0030413275,
+    "end_ehull": 0.039483500833334004
+  },
+  {
+    "start_id": "mp-2657",
+    "end_id": "mp-754769",
+    "category": "exp_theo",
+    "lcm_atoms": 24,
+    "start_atoms": 12,
+    "end_atoms": 24,
+    "start_ehull": 0.043638704166665,
+    "end_ehull": 0.036293397500001004
+  },
+  {
+    "start_id": "mp-1439",
+    "end_id": "mp-554278",
+    "category": "theo_theo",
+    "lcm_atoms": 12,
+    "start_atoms": 12,
+    "end_atoms": 12,
+    "start_ehull": 0.004523600833332001,
+    "end_ehull": 0.006417397499999001
+  },
+  {
+    "start_id": "mp-1439",
+    "end_id": "mp-34688",
+    "category": "theo_theo",
+    "lcm_atoms": 12,
+    "start_atoms": 12,
+    "end_atoms": 6,
+    "start_ehull": 0.004523600833332001,
+    "end_ehull": 0.014502442499999001
+  },
+  {
+    "start_id": "mp-1439",
+    "end_id": "mp-2420244",
+    "category": "theo_theo",
+    "lcm_atoms": 12,
+    "start_atoms": 12,
+    "end_atoms": 12,
+    "start_ehull": 0.004523600833332001,
+    "end_ehull": 0.016494126666666
+  },
+  {
+    "start_id": "mp-1439",
+    "end_id": "mp-430",
+    "category": "theo_theo",
+    "lcm_atoms": 12,
+    "start_atoms": 12,
+    "end_atoms": 12,
+    "start_ehull": 0.004523600833332001,
+    "end_ehull": 0.039483500833334004
+  },
+  {
+    "start_id": "mp-554278",
+    "end_id": "mp-34688",
+    "category": "theo_theo",
+    "lcm_atoms": 12,
+    "start_atoms": 12,
+    "end_atoms": 6,
+    "start_ehull": 0.006417397499999001,
+    "end_ehull": 0.014502442499999001
+  },
+  {
+    "start_id": "mp-554278",
+    "end_id": "mp-2420244",
+    "category": "theo_theo",
+    "lcm_atoms": 12,
+    "start_atoms": 12,
+    "end_atoms": 12,
+    "start_ehull": 0.006417397499999001,
+    "end_ehull": 0.016494126666666
+  },
+  {
+    "start_id": "mp-554278",
+    "end_id": "mp-430",
+    "category": "theo_theo",
+    "lcm_atoms": 12,
+    "start_atoms": 12,
+    "end_atoms": 12,
+    "start_ehull": 0.006417397499999001,
+    "end_ehull": 0.039483500833334004
+  },
+  {
+    "start_id": "mp-34688",
+    "end_id": "mp-2420244",
+    "category": "theo_theo",
+    "lcm_atoms": 12,
+    "start_atoms": 6,
+    "end_atoms": 12,
+    "start_ehull": 0.014502442499999001,
+    "end_ehull": 0.016494126666666
+  },
+  {
+    "start_id": "mp-34688",
+    "end_id": "mp-430",
+    "category": "theo_theo",
+    "lcm_atoms": 12,
+    "start_atoms": 6,
+    "end_atoms": 12,
+    "start_ehull": 0.014502442499999001,
+    "end_ehull": 0.039483500833334004
+  },
+  {
+    "start_id": "mp-2420244",
+    "end_id": "mp-430",
+    "category": "theo_theo",
+    "lcm_atoms": 12,
+    "start_atoms": 12,
+    "end_atoms": 12,
+    "start_ehull": 0.016494126666666,
+    "end_ehull": 0.039483500833334004
+  },
+  {
+    "start_id": "mp-1439",
+    "end_id": "mp-754769",
+    "category": "theo_theo",
+    "lcm_atoms": 24,
+    "start_atoms": 12,
+    "end_atoms": 24,
+    "start_ehull": 0.004523600833332001,
+    "end_ehull": 0.036293397500001004
+  },
+  {
+    "start_id": "mp-554278",
+    "end_id": "mp-754769",
+    "category": "theo_theo",
+    "lcm_atoms": 24,
+    "start_atoms": 12,
+    "end_atoms": 24,
+    "start_ehull": 0.006417397499999001,
+    "end_ehull": 0.036293397500001004
+  },
+  {
+    "start_id": "mp-34688",
+    "end_id": "mp-754769",
+    "category": "theo_theo",
+    "lcm_atoms": 24,
+    "start_atoms": 6,
+    "end_atoms": 24,
+    "start_ehull": 0.014502442499999001,
+    "end_ehull": 0.036293397500001004
+  },
+  {
+    "start_id": "mp-2420244",
+    "end_id": "mp-754769",
+    "category": "theo_theo",
+    "lcm_atoms": 24,
+    "start_atoms": 12,
+    "end_atoms": 24,
+    "start_ehull": 0.016494126666666,
+    "end_ehull": 0.036293397500001004
+  },
+  {
+    "start_id": "mp-754769",
+    "end_id": "mp-430",
+    "category": "theo_theo",
+    "lcm_atoms": 24,
+    "start_atoms": 24,
+    "end_atoms": 12,
+    "start_ehull": 0.036293397500001004,
+    "end_ehull": 0.039483500833334004
+  }
+]

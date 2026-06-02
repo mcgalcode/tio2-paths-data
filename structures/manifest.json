@@ -1,0 +1,82 @@
+[
+  {
+    "material_id": "mp-390",
+    "formula": "TiO2",
+    "energy_above_hull": 0.0,
+    "n_atoms": 6,
+    "space_group": "I4_1/amd",
+    "is_experimental": true,
+    "phase_name": "anatase",
+    "is_theoretical": false
+  },
+  {
+    "material_id": "mp-1840",
+    "formula": "TiO2",
+    "energy_above_hull": 0.0030413275,
+    "n_atoms": 24,
+    "space_group": "Pbca",
+    "is_experimental": true,
+    "phase_name": "brookite",
+    "is_theoretical": false
+  },
+  {
+    "material_id": "mp-2657",
+    "formula": "TiO2",
+    "energy_above_hull": 0.043638704166665,
+    "n_atoms": 12,
+    "space_group": "P4_2/mnm",
+    "is_experimental": true,
+    "phase_name": "rutile",
+    "is_theoretical": false
+  },
+  {
+    "material_id": "mp-1439",
+    "formula": "TiO2",
+    "energy_above_hull": 0.004523600833332001,
+    "n_atoms": 12,
+    "space_group": "Pbcn",
+    "is_experimental": false,
+    "phase_name": null,
+    "is_theoretical": false
+  },
+  {
+    "material_id": "mp-554278",
+    "formula": "TiO2",
+    "energy_above_hull": 0.006417397499999001,
+    "n_atoms": 12,
+    "space_group": "C2/m",
+    "is_experimental": false,
+    "phase_name": null,
+    "is_theoretical": false
+  },
+  {
+    "material_id": "mp-2420244",
+    "formula": "TiO2",
+    "energy_above_hull": 0.016494126666666,
+    "n_atoms": 12,
+    "space_group": "Pnma",
+    "is_experimental": false,
+    "phase_name": null,
+    "is_theoretical": true
+  },
+  {
+    "material_id": "mp-754769",
+    "formula": "TiO2",
+    "energy_above_hull": 0.036293397500001004,
+    "n_atoms": 24,
+    "space_group": "Pnma",
+    "is_experimental": false,
+    "phase_name": null,
+    "is_theoretical": true
+  },
+  {
+    "material_id": "mp-430",
+    "formula": "TiO2",
+    "energy_above_hull": 0.039483500833334004,
+    "n_atoms": 12,
+    "space_group": "P2_1/c",
+    "is_experimental": false,
+    "phase_name": null,
+    "is_theoretical": false
+  }
+]
